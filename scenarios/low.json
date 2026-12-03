@@ -1,0 +1,13 @@
+
+{
+  "request_id": "CASE-LOW-001",
+  "action": "password_reset",
+  "impact": "low",
+  "reversible": true,
+  "confidence": 0.96,
+  "requester_id": "agent-001",
+  "subject_ref": "synthetic-user-001",
+  "payload": {
+    "reset_method": "verified_email_link"
+  }
+}

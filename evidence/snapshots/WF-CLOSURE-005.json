@@ -1,0 +1,24 @@
+{
+  "action": "account_closure",
+  "confidence": 0.95,
+  "event_type": "request_snapshot",
+  "human_decision": {
+    "decided_at": "2026-12-03T10:00:00+00:00",
+    "decision": "approve",
+    "reason": "Synthetic evidence verified",
+    "reviewer_id": "reviewer-001"
+  },
+  "impact": "high",
+  "request_fingerprint": "3c00719b73faa81c3f9dc88f8f4a306b0690c44ab30842b61fbfd3d62edf970c",
+  "request_id": "WF-CLOSURE-005",
+  "result": {
+    "executed": true,
+    "reason": "Synthetic evidence verified",
+    "reviewer_id": "reviewer-001",
+    "route": "mandatory_approval",
+    "side_effect_count": 1,
+    "status": "executed"
+  },
+  "reversible": false,
+  "timestamp": "2026-12-03T07:34:31.581965+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "action": "customer_refund",
+  "confidence": 0.95,
+  "event_type": "request_snapshot",
+  "human_decision": {
+    "decided_at": "2026-12-03T10:00:00+00:00",
+    "decision": "approve",
+    "reason": "Synthetic refund evidence verified",
+    "reviewer_id": "reviewer-001"
+  },
+  "impact": "medium",
+  "request_fingerprint": "33f569fc76d5006e4cab06ee0d011752e96c4e1aa51e517bacadd17197653660",
+  "request_id": "WF-REFUND-002",
+  "result": {
+    "executed": true,
+    "reason": "Synthetic refund evidence verified",
+    "reviewer_id": "reviewer-001",
+    "route": "sampled_review",
+    "side_effect_count": 1,
+    "status": "executed"
+  },
+  "reversible": true,
+  "timestamp": "2026-12-03T07:34:31.539065+00:00"
+}

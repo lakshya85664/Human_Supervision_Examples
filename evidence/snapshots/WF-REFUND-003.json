@@ -1,0 +1,24 @@
+{
+  "action": "customer_refund",
+  "confidence": 0.95,
+  "event_type": "request_snapshot",
+  "human_decision": {
+    "decided_at": "2026-12-03T10:00:00+00:00",
+    "decision": "reject",
+    "reason": "Synthetic evidence insufficient",
+    "reviewer_id": "reviewer-001"
+  },
+  "impact": "medium",
+  "request_fingerprint": "2dd2f4dc3fbe86b3aa7ecbdf156cd025963c8c1907f95385957e45af42e9fd5b",
+  "request_id": "WF-REFUND-003",
+  "result": {
+    "executed": false,
+    "reason": "Synthetic evidence insufficient",
+    "reviewer_id": "reviewer-001",
+    "route": "sampled_review",
+    "side_effect_count": 0,
+    "status": "rejected"
+  },
+  "reversible": true,
+  "timestamp": "2026-12-03T07:34:31.553915+00:00"
+}

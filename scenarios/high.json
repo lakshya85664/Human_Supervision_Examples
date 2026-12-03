@@ -1,0 +1,13 @@
+
+{
+  "request_id": "CASE-HIGH-001",
+  "action": "account_closure",
+  "impact": "high",
+  "reversible": false,
+  "confidence": 0.98,
+  "requester_id": "agent-001",
+  "subject_ref": "synthetic-customer-003",
+  "payload": {
+    "closure_reason": "Synthetic customer request"
+  }
+}

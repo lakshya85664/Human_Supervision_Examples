@@ -1,0 +1,15 @@
+
+{
+  "request_id": "CASE-MEDIUM-001",
+  "action": "customer_refund",
+  "impact": "medium",
+  "reversible": true,
+  "confidence": 0.91,
+  "requester_id": "agent-001",
+  "subject_ref": "synthetic-customer-002",
+  "payload": {
+    "refund_amount": 750,
+    "currency": "INR",
+    "reason": "Synthetic service issue"
+  }
+}

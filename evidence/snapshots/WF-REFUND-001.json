@@ -1,0 +1,18 @@
+{
+  "action": "customer_refund",
+  "confidence": 0.95,
+  "event_type": "request_snapshot",
+  "impact": "medium",
+  "request_fingerprint": "0631788b1b83974dfc083635cc8c61b33bcb1df122b13ef76f55e9700df821c1",
+  "request_id": "WF-REFUND-001",
+  "result": {
+    "executed": false,
+    "reason": "Refund actions require sampled human review",
+    "reviewer_id": null,
+    "route": "sampled_review",
+    "side_effect_count": 0,
+    "status": "pending_review"
+  },
+  "reversible": true,
+  "timestamp": "2026-12-03T07:34:31.528104+00:00"
+}

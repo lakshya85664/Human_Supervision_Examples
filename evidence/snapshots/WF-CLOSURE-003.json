@@ -1,0 +1,18 @@
+{
+  "action": "account_closure",
+  "confidence": 0.95,
+  "event_type": "request_snapshot",
+  "impact": "high",
+  "request_fingerprint": "7121d77f0a732b12be7fb762f73cc482e995ee14be67d090164ea1db0b7edc2f",
+  "request_id": "WF-CLOSURE-003",
+  "result": {
+    "executed": false,
+    "reason": "Account closure is high-impact and difficult to reverse",
+    "reviewer_id": null,
+    "route": "mandatory_approval",
+    "side_effect_count": 0,
+    "status": "pending_review"
+  },
+  "reversible": false,
+  "timestamp": "2026-12-03T07:34:31.559785+00:00"
+}

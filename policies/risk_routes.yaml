@@ -1,0 +1,24 @@
+
+version: "1.0"
+
+confidence:
+  minimum_for_automatic_action: 0.80
+
+routes:
+  password_reset:
+    allowed_impact: low
+    reversible_required: true
+    supervision: policy_allowed
+    reason: "Low-impact reversible password-reset workflow"
+
+  customer_refund:
+    allowed_impact: medium
+    reversible_required: true
+    supervision: sampled_review
+    reason: "Refund actions require sampled human review"
+
+  account_closure:
+    allowed_impact: high
+    reversible_required: false
+    supervision: mandatory_approval
+    reason: "Account closure is high-impact and difficult to reverse"

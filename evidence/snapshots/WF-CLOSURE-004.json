@@ -1,0 +1,18 @@
+{
+  "action": "account_closure",
+  "confidence": 0.95,
+  "event_type": "request_snapshot",
+  "impact": "high",
+  "request_fingerprint": "303f0756c89f8643d1b93177f569995d3de0ba53feef7cb406a9223eb8085a38",
+  "request_id": "WF-CLOSURE-004",
+  "result": {
+    "executed": false,
+    "reason": "Human review timed out; no approval received",
+    "reviewer_id": null,
+    "route": "mandatory_approval",
+    "side_effect_count": 0,
+    "status": "expired"
+  },
+  "reversible": false,
+  "timestamp": "2026-12-03T07:34:31.565437+00:00"
+}
